@@ -9,7 +9,7 @@
 > This is a thought experiment, not a paper, and it reports no experimental results.  
 > Rebuttals, counterexamples, and references are welcome. If someone has already done this, please send me a link.
 
-**Design sequel (v1.1, Chinese):** [内名——从形状到转译](DESIGN.md)
+**Design sequel (v1.2, Chinese):** [内名——从形状到转译](DESIGN.md)
 
 **In one sentence:** Perhaps AI does not remember a cat head by storing a picture or an answer. It learns to re-form, inside itself, a fleeting “shape,” and to distil a name of its own for that shape. Understanding is not two results lining up; it is the native process running.
 
